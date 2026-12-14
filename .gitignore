@@ -9,3 +9,13 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Firebase/HMS configs, service account keys and signing keys stay out of the public repository
+google-services.json
+agconnect-services.json
+*firebase-adminsdk*.json
+firebase-production/
+*.jks
+*.keystore
+*.p12
+signing/

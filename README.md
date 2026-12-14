@@ -8,7 +8,7 @@ The sample app demonstrates:
 - User ID registration for cross-device tracking
 - Posting in-app events
 - Retrieving device info (push token, HWID, user ID)
-- Live Update notifications (Android 15+)
+- Live Update notifications (Android 16+)
 
 Browse the source code to see how each feature is implemented.
 
